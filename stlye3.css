@@ -1,0 +1,525 @@
+body {
+    background-color: black;
+}
+
+h1, h2, h3, h4 {
+    color: white;
+}
+
+a {
+    color: rgb(200, 200, 200);
+}
+
+.Logo {
+    width: 25px;
+    height: 25px;
+    border-radius: 7px;
+    z-index: 2;
+    margin-left: 5px;
+    margin-top: 5px;
+    top: 35px;
+    left: 8em;
+    position: absolute;
+}
+
+.logo_box {
+    background-color: white;
+    width: 35px;
+    height: 35px;
+    top: 35px;
+    left: 8em;
+    border-radius: 12px;
+    position: absolute;
+}
+
+.btn {
+    background-color: black;
+    width: 35px;
+    height: 35px;
+    margin-left: 70px;
+    margin-top: 28px;
+    border-radius: 10px;
+    border: none;
+    border-color: black;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: rgb(100, 100, 255);
+    border-radius: 10px;
+    border-color: rgb(100, 100, 255);
+    transform: .5;
+}
+
+.arrow {
+    color: white;
+    font-size: 15px;
+}
+
+.text {
+    margin-top: -43px;
+    margin-bottom: 0px;
+    margin-left: 170px;
+}
+
+.text_1 {
+    margin-left: 120px;
+}
+
+.main {
+    margin-left: 290px;
+    margin-top: 70px;
+}
+
+.icon2 {
+    width: 25px;
+    height: 25px;
+    margin: 0px;
+    margin-bottom: -30px;
+}
+
+.text_2 {
+    margin: 0px;
+    margin-left: 32px;
+}
+
+.text_4 {
+    margin-top: 30px;
+}
+
+.input-box {
+    width: 370px;
+    height: 30px;
+    background-color: black;
+    color: white;
+    border: black;
+    border-radius: 8px;
+    outline: none;
+}
+
+.input-box:focus {
+    border-color: #5b6dff;
+    box-shadow: 
+        0 0 6px rgba(91, 109, 255, 0.8),
+        0 0 15px rgba(91, 109, 255, 0.6),
+        0 0 25px rgba(91, 109, 255, 0.4);
+    transition: all 0.25s ease-in-out;
+}
+
+.select_box {
+    background-color: black;
+    color: white;
+    border-radius: 8px;
+    width: 150px;
+    height: 30px;
+    border: 1px solid black;
+}
+
+.select_box:focus {
+    outline: none;         
+    border: 1px solid black; 
+    box-shadow: none;       
+}
+
+option {
+    border: 1px solid black;
+}
+
+option:hover {
+    border-color: #5b6dff;
+}
+
+.project_field {
+    margin-left: 25em;
+    margin-top: -98px;
+}
+
+.input-box_2 {
+    width: 740px;
+    height: 30px;
+    background-color: black;
+    color: white;
+    border: black;
+    border-radius: 8px;
+    outline: none;
+}
+
+.input-box_2:focus {
+    border-color: #5b6dff;
+    box-shadow: 
+        0 0 6px rgba(91, 109, 255, 0.8),
+        0 0 15px rgba(91, 109, 255, 0.6),
+        0 0 25px rgba(91, 109, 255, 0.4);
+    transition: all 0.25s ease-in-out;
+}
+
+.input-box_3 {
+    width: 740px;
+    height: 30px;
+    background-color: black;
+    color: white;
+    border: black;
+    border-radius: 8px;
+    outline: none;
+    padding-bottom: 80px;
+}
+
+.input-box_3:focus {
+    border-color: #5b6dff;
+    box-shadow: 
+        0 0 6px rgba(91, 109, 255, 0.8),
+        0 0 15px rgba(91, 109, 255, 0.6),
+        0 0 25px rgba(91, 109, 255, 0.4);
+    transition: all 0.25s ease-in-out;
+}
+
+.text_5 {
+    margin-left: 27px;
+}
+
+.calendar-icon {
+    width: 25px;
+    height: 25px;
+    position: absolute;
+}
+
+.select_box_2{
+    background-color: black;
+    color: white;
+    border-radius: 8px;
+    width: 150px;
+    height: 30px;
+    border: 1px solid black;
+}
+
+.select_box_2:focus {
+    outline: none;         
+    border: 1px solid black; 
+    box-shadow: none;       
+}
+
+.active_area {
+    margin-left: 17em;
+    margin-top: -94px;
+}
+
+.location-icon {
+    width: 25px;
+    height: 25px;
+    position: absolute;
+}
+
+.text_6 {
+    margin-left: 27px;
+}
+
+.input-box_4 {
+    width: 270px;
+    height: 30px;
+    background-color: black;
+    color: white;
+    border: black;
+    border-radius: 8px;
+    outline: none;
+}
+
+.input-box_4:focus {
+    border-color: #5b6dff;
+    box-shadow: 
+        0 0 6px rgba(91, 109, 255, 0.8),
+        0 0 15px rgba(91, 109, 255, 0.6),
+        0 0 25px rgba(91, 109, 255, 0.4);
+    transition: all 0.25s ease-in-out;
+}
+
+.meeting_method {
+    margin-left: 38em;
+    margin-top: -94px;
+}
+
+.clock-icon {
+    width: 25px;
+    height: 25px;
+    position: absolute;
+}
+
+.text_7 {
+    margin-left: 27px;
+}
+
+.select_box_3{
+    background-color: black;
+    color: white;
+    border-radius: 8px;
+    width: 150px;
+    height: 30px;
+    border: 1px solid black;
+}
+
+.select_box_3:focus {
+    outline: none;         
+    border: 1px solid black; 
+    box-shadow: none;       
+}
+
+.school_information_icon{
+    width: 35px;
+    height: 55px;
+    position: absolute;
+    margin-top: -13px;
+    margin-left: -6px;
+}
+
+.text_8 {
+    margin-top: 80px;
+    margin-bottom: 0px;
+    margin-left: 27px;
+}
+
+.select_box_4 {
+    background-color: black;
+    color: white;
+    border-radius: 8px;
+    width: 150px;
+    height: 30px;
+    border: 1px solid black;
+}
+
+.select_box_4:focus {
+    outline: none;         
+    border: 1px solid black; 
+    box-shadow: none;       
+}
+
+.School_year {
+    margin-left: 17em;
+    margin-top: -93px;
+}
+
+.select_box_5 {
+    background-color: black;
+    color: white;
+    border-radius: 8px;
+    width: 150px;
+    height: 30px;
+    border: 1px solid black;
+}
+
+.select_box_5:focus {
+    outline: none;         
+    border: 1px solid black; 
+    box-shadow: none;       
+}
+
+.class_number {
+    margin-left: 38em;
+    margin-top: -93px;
+}
+
+.input-box_5 {
+    width: 200px;
+    height: 30px;
+    background-color: black;
+    color: white;
+    border: black;
+    border-radius: 8px;
+    outline: none;
+}
+
+.input-box_5:focus {
+    border-color: #5b6dff;
+    box-shadow: 
+        0 0 6px rgba(91, 109, 255, 0.8),
+        0 0 15px rgba(91, 109, 255, 0.6),
+        0 0 25px rgba(91, 109, 255, 0.4);
+    transition: all 0.25s ease-in-out;
+}
+
+.input-box_6 {
+    width: 800px;
+    height: 30px;
+    background-color: black;
+    color: white;
+    border: black;
+    border-radius: 8px;
+    outline: none;
+}
+
+.input-box_6:focus {
+    border-color: #5b6dff;
+    box-shadow: 
+        0 0 6px rgba(91, 109, 255, 0.8),
+        0 0 15px rgba(91, 109, 255, 0.6),
+        0 0 25px rgba(91, 109, 255, 0.4);
+    transition: all 0.25s ease-in-out;
+}
+
+.people_icon {
+    width: 35px;
+    height: 45px;
+    position: absolute;
+    z-index: -1;
+    margin-top: -8px;
+    margin-left: -5px;
+}
+
+.text_9 {
+    margin-top: 80px;
+    margin-bottom: 0px;
+    margin-left: 28px;
+}
+
+.recruitment {
+    margin-left: 20px;
+}
+
+.text_10 {
+    font-size: 17px;
+    margin-top: 50px;
+}
+
+.input-box_7 {
+    width: 370px;
+    height: 30px;
+    background-color: black;
+    color: white;
+    border: black;
+    border-radius: 8px;
+    outline: none;
+}
+
+.input-box_7:focus {
+    border-color: #5b6dff;
+    box-shadow: 
+        0 0 6px rgba(91, 109, 255, 0.8),
+        0 0 15px rgba(91, 109, 255, 0.6),
+        0 0 25px rgba(91, 109, 255, 0.4);
+    transition: all 0.25s ease-in-out;
+}
+
+.personnel {
+    margin-left: 27em;
+    margin-top: -94px;
+}
+
+.select_box_6 {
+    background-color: black;
+    color: white;
+    border-radius: 8px;
+    width: 150px;
+    height: 30px;
+    border: 1px solid black;
+}
+
+.select_box_6:focus {
+    outline: none;         
+    border: 1px solid black; 
+    box-shadow: none;       
+}
+
+.required_skills {
+    margin-left: 20px;
+}
+
+.input-box_8 {
+    width: 770px;
+    height: 30px;
+    background-color: black;
+    color: white;
+    border: black;
+    border-radius: 8px;
+    outline: none;
+}
+
+.input-box_8:focus {
+    border-color: #5b6dff;
+    box-shadow: 
+        0 0 6px rgba(91, 109, 255, 0.8),
+        0 0 15px rgba(91, 109, 255, 0.6),
+        0 0 25px rgba(91, 109, 255, 0.4);
+    transition: all 0.25s ease-in-out;
+}
+
+.addbtn {
+    width: 60px;
+    height: 39px;
+    color: white;
+    background-color: black;
+    border: none;
+    border-color: black;
+    cursor: pointer;
+    padding: 0px;
+    margin-left: 60em;
+    position: relative;
+    padding: 0;
+    top: -34px;
+}
+
+.addbtn:hover {
+    background-color: rgb(100, 100, 255);
+    border-radius: 10px;
+    border-color: rgb(100, 100, 255);
+    transform: .5;
+}
+
+#list {
+    color: white;
+}
+
+.details {
+    margin-left: 20px;
+}
+
+.input-box_9 {
+    width: 790px;
+    height: 30px;
+    background-color: black;
+    color: white;
+    border: black;
+    border-radius: 8px;
+    outline: none;
+    padding-bottom: 40px;
+}
+
+.input-box_9:focus {
+    border-color: #5b6dff;
+    box-shadow: 
+        0 0 6px rgba(91, 109, 255, 0.8),
+        0 0 15px rgba(91, 109, 255, 0.6),
+        0 0 25px rgba(91, 109, 255, 0.4);
+    transition: all 0.25s ease-in-out;
+}
+
+.delete-btn {
+    width: 60px;
+    height: 39px;
+    color: white;
+    background-color: black;
+    border: none;
+    border-color: black;
+    cursor: pointer;
+}
+
+.delete-btn:hover {
+    background-color: rgb(100, 100, 255);
+    border-radius: 10px;
+    border-color: rgb(100, 100, 255);
+    transform: .5;
+}
+
+.add_position {
+    width: 865px;
+    height: 35px;
+    color: white;
+    background-color: black;
+    border: none;
+    border-color: black;
+    cursor: pointer;
+}
+
+.add_position:hover {
+    background-color: rgb(100, 100, 255);
+    border-radius: 10px;
+    border-color: rgb(100, 100, 255);
+    transform: .5;
+}
