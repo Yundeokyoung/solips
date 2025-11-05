@@ -5,8 +5,7 @@ body {
 h1, h2, h3, h4 {
     color: white;
 }
-
-a {
+p {
     color: rgb(200, 200, 200);
 }
 
@@ -153,7 +152,7 @@ option:hover {
     transition: all 0.25s ease-in-out;
 }
 
-.input-box_3 {
+.textarea_box {
     width: 740px;
     height: 30px;
     background-color: black;
@@ -164,7 +163,7 @@ option:hover {
     padding-bottom: 80px;
 }
 
-.input-box_3:focus {
+.textarea_box:focus {
     border-color: #5b6dff;
     box-shadow: 
         0 0 6px rgba(91, 109, 255, 0.8),
@@ -213,7 +212,7 @@ option:hover {
     margin-left: 27px;
 }
 
-.input-box_4 {
+.input-box_3 {
     width: 270px;
     height: 30px;
     background-color: black;
@@ -223,7 +222,7 @@ option:hover {
     outline: none;
 }
 
-.input-box_4:focus {
+.input-box_3:focus {
     border-color: #5b6dff;
     box-shadow: 
         0 0 6px rgba(91, 109, 255, 0.8),
@@ -316,7 +315,7 @@ option:hover {
     margin-top: -93px;
 }
 
-.input-box_5 {
+.input-box_4 {
     width: 200px;
     height: 30px;
     background-color: black;
@@ -326,7 +325,7 @@ option:hover {
     outline: none;
 }
 
-.input-box_5:focus {
+.input-box_4:focus {
     border-color: #5b6dff;
     box-shadow: 
         0 0 6px rgba(91, 109, 255, 0.8),
@@ -335,7 +334,7 @@ option:hover {
     transition: all 0.25s ease-in-out;
 }
 
-.input-box_6 {
+.input-box_5 {
     width: 800px;
     height: 30px;
     background-color: black;
@@ -345,7 +344,7 @@ option:hover {
     outline: none;
 }
 
-.input-box_6:focus {
+.input-box_5:focus {
     border-color: #5b6dff;
     box-shadow: 
         0 0 6px rgba(91, 109, 255, 0.8),
@@ -378,7 +377,7 @@ option:hover {
     margin-top: 50px;
 }
 
-.input-box_7 {
+.input-box_6 {
     width: 370px;
     height: 30px;
     background-color: black;
@@ -388,7 +387,7 @@ option:hover {
     outline: none;
 }
 
-.input-box_7:focus {
+.input-box_6:focus {
     border-color: #5b6dff;
     box-shadow: 
         0 0 6px rgba(91, 109, 255, 0.8),
@@ -421,7 +420,7 @@ option:hover {
     margin-left: 20px;
 }
 
-.input-box_8 {
+.input-box_7 {
     width: 770px;
     height: 30px;
     background-color: black;
@@ -431,7 +430,7 @@ option:hover {
     outline: none;
 }
 
-.input-box_8:focus {
+.input-box_7:focus {
     border-color: #5b6dff;
     box-shadow: 
         0 0 6px rgba(91, 109, 255, 0.8),
@@ -470,7 +469,7 @@ option:hover {
     margin-left: 20px;
 }
 
-.input-box_9 {
+.textarea_box_2 {
     width: 790px;
     height: 30px;
     background-color: black;
@@ -481,7 +480,7 @@ option:hover {
     padding-bottom: 40px;
 }
 
-.input-box_9:focus {
+.textarea_box_2:focus {
     border-color: #5b6dff;
     box-shadow: 
         0 0 6px rgba(91, 109, 255, 0.8),
@@ -515,11 +514,131 @@ option:hover {
     border: none;
     border-color: black;
     cursor: pointer;
+    margin-top: 50px;
 }
 
 .add_position:hover {
     background-color: rgb(100, 100, 255);
     border-radius: 10px;
     border-color: rgb(100, 100, 255);
+    transform: .5;
+}
+
+.text_11 {
+    margin-bottom: 0px;
+    font-size: 17px;
+}
+
+.text_12 {
+    margin-top: 20px;
+    margin-bottom: 7px;
+    font-size: 15px;
+}
+
+.input-box_8 {
+    width: 400px;
+    height: 30px;
+    background-color: black;
+    color: white;
+    border: black;
+    border-radius: 8px;
+    outline: none;
+}
+
+.input-box_8:focus {
+    border-color: #5b6dff;
+    box-shadow: 
+        0 0 6px rgba(91, 109, 255, 0.8),
+        0 0 15px rgba(91, 109, 255, 0.6),
+        0 0 25px rgba(91, 109, 255, 0.4);
+    transition: all 0.25s ease-in-out;
+}
+
+.phone_number {
+    margin-left: 27em;
+    margin-top: -73.2px;
+}
+
+.text_13 {
+    margin-bottom: 3px; 
+    font-size: 15px;
+}
+
+.input-box_9 {
+    width: 400px;
+    height: 30px;
+    background-color: black;
+    color: white;
+    border: black;
+    border-radius: 8px;
+    outline: none;
+}
+
+.input-box_9:focus {
+    border-color: #5b6dff;
+    box-shadow: 
+        0 0 6px rgba(91, 109, 255, 0.8),
+        0 0 15px rgba(91, 109, 255, 0.6),
+        0 0 25px rgba(91, 109, 255, 0.4);
+    transition: all 0.25s ease-in-out;
+}
+
+.textarea_box_3 {
+    width: 838px;
+    height: 60px;
+    background-color: black;
+    color: white;
+    border: black;
+    border-radius: 8px;
+    outline: none;
+}
+
+.textarea_box_3:focus {
+    border-color: #5b6dff;
+    box-shadow: 
+        0 0 6px rgba(91, 109, 255, 0.8),
+        0 0 15px rgba(91, 109, 255, 0.6),
+        0 0 25px rgba(91, 109, 255, 0.4);
+    transition: all 0.25s ease-in-out;
+}
+
+.btn_2 {
+    margin-left: 20em;
+    margin-top: 55px;
+}
+
+.save-btn {
+    width: 450px;
+    height: 39px;
+    color: white;
+    background-color: black;
+    border: none;
+    border-color: black;
+    cursor: pointer;
+    margin-left: -350px;
+}
+
+.save-btn:hover {
+    background-color: rgb(100, 100, 255);
+    border-radius: 10px;
+    border-color: rgb(100, 100, 255);
+    transform: .5;
+}
+
+.post-btn {
+    width: 450px;
+    height: 39px;
+    color: white;
+    background-color: rgb(100, 100, 255);
+    border: none;
+    border-color: rgb(100, 100, 255);
+    cursor: pointer;
+    border-radius: 10px;
+}
+
+.post-btn:hover {
+    background-color: rgb(70, 70, 255);
+    border-radius: 10px;
+    border-color: rgb(70, 70, 251);
     transform: .5;
 }

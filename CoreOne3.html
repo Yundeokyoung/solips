@@ -16,13 +16,13 @@
             <div class="logo_box"></div>
         </div>
         <h1 class="text">새 팀 만들기</h1>
-        <a class="text_1">프로젝트 팀을 구성하고 팀원을 모집해보세요</a>
+        <p class="text_1">프로젝트 팀을 구성하고 팀원을 모집해보세요</p>
     </div>
     <div class="main">
         <div>
             <img src="icon2.png" class="icon2">
             <h3 class="text_2">프로젝트 기본 정보</h2>
-            <a class="text_3">프로젝트의 기본적인 정보를 입력해주세요</a>
+            <p class="text_3">프로젝트의 기본적인 정보를 입력해주세요</p>
             <div>
                 <h4 class="text_4">팀 이름</h4>
                 <input type="text" class="input-box" placeholder="예: CoreOne 개발팀">
@@ -44,7 +44,7 @@
             </div>
             <div>
                 <h4>프로젝트 설명</h4>
-                <input type="text" class="input-box_3" placeholder="프로젝트의 목표, 주요 기능, 기대 효과 등을 상세히 설명해 주세요">
+                <textarea class="textarea_box" placeholder="프로젝트의 목표, 주요 기능, 기대 효과 등을 상세히 설명해 주세요"></textarea>
             </div>
             <div>
                 <div>
@@ -62,7 +62,7 @@
                 <div class="active_area">
                     <img src="icon4.png" class="location-icon">
                     <h4 class="text_6">활동 지역</h4>
-                    <input type="text" class="input-box_4" placeholder="예: 서울, 온라인">
+                    <input type="text" class="input-box_3" placeholder="예: 서울, 온라인">
                 </div>
                 <div class="meeting_method">
                     <img src="icon5.png" class="clock-icon">
@@ -80,7 +80,7 @@
             <div>
                 <img src="icon6.png" class="school_information_icon">
                 <h3 class="text_8">학교 정보</h3>
-                <a>팀장의 학교 정보를 입력해주세요</a>
+                <p>팀장의 학교 정보를 입력해주세요</p>
             </div>
             <div class="department">
                 <h4>학과</h4>
@@ -96,7 +96,7 @@
             </div>
             <div class="School_year">
                 <h4>학년</h4>
-                <select class="select_box_5">
+                <select class="select_box_4">
                     <option disabled selected hidden>학년 선택</option>
                     <option>1학년</option>
                     <option>2학년</option>
@@ -106,21 +106,21 @@
             </div>
             <div class="class_number">
                 <h4>학번</h4>
-                <input type="text" class="input-box_5" placeholder="예: 20240001">
+                <input type="text" class="input-box_4" placeholder="예: 20240001">
             </div>
             <div class="subject">
                 <h4>관련 수강 과목 (선택)</h4>
-                <input type="text" class="input-box_6" placeholder="예: 캡스톤 디자인, 소프트웨어 공학">
+                <input type="text" class="input-box_5" placeholder="예: 캡스톤 디자인, 소프트웨어 공학">
             </div>
         </div>
         <div>
             <img src="icon7.png" class="people_icon">
             <h3 class="text_9">팀원 모집</h3>
-            <a>필요한 팀원의 포지션과 요구사항을 설정해주세요</a>
+            <p>필요한 팀원의 포지션과 요구사항을 설정해주세요</p>
             <div class="recruitment">
                 <h4 class="text_10">모집 포지션 1</h4>
                 <h4>포지션명</h4>
-                <input type="text" class="input-box_7" id="position" placeholder="예: 프론트엔드 개발자">
+                <input type="text" class="input-box_6" id="position" placeholder="예: 프론트엔드 개발자" />
             </div>
             <div class="personnel">
                 <h4>모집인원</h4>
@@ -134,15 +134,35 @@
             </div>
             <div class="required_skills">
                 <h4>필요 스킬</h4>
-                <input type="text" class="input-box_8" id="skills" placeholder="스킬을 입력하세요">
+                <input type="text" class="input-box_7" id="skills" placeholder="스킬을 입력하세요" />
             </div>
             <button class="addbtn" id="addBtn">추가</button>
             <div class="details">
                 <h4>상세 요구사항</h4>
-                <input type="text" id="details" class="input-box_9" placeholder="해당 포지션에 대한 싱세한 요구사항을 작성해주세요">
+                <textarea class="textarea_box_2" id="details" placeholder="해당 포지션에 대한 싱세한 요구사항을 작성해주세요"></textarea>
             </div>
             <div id="list"></div>
             <button class="add_position" id="add_position_btn">+ 포지션 추가</button>
+            <div>
+                <h3 class="text_11">연락처 정보</h3>
+                <p>지원자들이 연락할 수 있는 정보를 입력하세요</p>
+                <div class="email">
+                    <h4 class="text_12">학교 이메일</h4>
+                    <input type="text" class="input-box_8" placeholder="example@gsm.hs.kr" />
+                </div>
+                <div class="phone_number">
+                    <h3 class="text_13">연락처(선택)</h3>
+                    <input type="text" class="input-box_9" placeholder="010-1234-5678" />
+                </div>
+                <div>
+                    <h3 class="text_14">지원자 요구사항</h3>
+                    <textarea class="textarea_box_3" placeholder="지원자들에게 요구하는 조건이나 준비사항을 작성해주세요"></textarea>
+                </div>
+            </div>
+            <div class="btn_2">
+                <button class="save-btn">임시저장</button>
+                <button class="post-btn">팀 모집글 게시하기</button>
+            </div>
         </div>
     </div>
     <script src="recruitment.js"></script>
