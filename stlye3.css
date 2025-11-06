@@ -489,17 +489,20 @@ option:hover {
     transition: all 0.25s ease-in-out;
 }
 
-.delete-btn {
-    width: 60px;
-    height: 39px;
-    color: white;
+.delete_btn {
+    width: 35px;
+    height: 30px;
+    color: red;
     background-color: black;
     border: none;
     border-color: black;
     cursor: pointer;
+    border-radius: 10px;
+    margin-left: 59em;
+    
 }
 
-.delete-btn:hover {
+.delete_btn:hover {
     background-color: rgb(100, 100, 255);
     border-radius: 10px;
     border-color: rgb(100, 100, 255);
